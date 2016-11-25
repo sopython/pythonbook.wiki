@@ -39,8 +39,11 @@ Chapter 1: First steps
   * How to exit
   * How to edit in the interactive interpreter incl. ctrl-c/similar for discarding input
   * Understanding syntax errors
-  * What is a trace back
-  * Explain how to ask questions with trace back especially on stack overflow
+  * What is a traceback, what parts of it are important, what do they mean.
+  * Explain how to find out a solution to a traceback using Google
+      * Explain how if all else fails, one can ask on Stack Overflow, what 
+        parts of traceback are necessary, which can be omitted in a long traceback,
+        how to format a question.
   * First actual program: Hello world / My hovercraft is full of eels
   * How to write a program in a file
   * How to run the program from a file
