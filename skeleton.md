@@ -34,7 +34,7 @@ Introduction
 Chapter 1: First steps
 ----------------------
 
-  * How to start Python 3 interpreter
+  * How to start the Python 3 interpreter
   * How to check the version number of the interpreter you're running ^
   * How to exit
   * How to edit in the interactive interpreter incl. ctrl-c/similar for discarding input
@@ -58,6 +58,28 @@ Chapter 2: Python as a calculator
   * Explain the operators `+`, `-`, `*`, `/`, `//`, `%`, unary `-`. 
   * Precedence, parentheses
   * Assigning values to variables - use specific nomenclature: *bound to a value*
-  * Variables can be rebound
+  * Variables can be re-bound
   * Using variables in calculations
   * Writing a function for repeated calculations
+
+Chapter 3: Strings
+---------------------------------
+
+  * What is a string?
+  * What did Python 3 do to strings and why is everyone afraid of them?
+  * 
+
+
+Chapter 4: Basic Data Structures In Python
+---------------------------------
+
+  * What is a data structure?
+  * What data structures are available in Python?
+  * What is a list
+      * Example using list
+  * What is a tuple
+      * Example using tuple
+  * What is a set
+      * Example using set
+  * What is a dictionary
+      * Example using dictionary
