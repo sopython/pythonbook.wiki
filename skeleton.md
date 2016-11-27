@@ -66,8 +66,6 @@ Chapter 3: Strings
 ---------------------------------
 
   * What is a string?
-  * What did Python 3 do to strings and why is everyone afraid of them?
-  * 
 
 
 Chapter 4: Basic Data Structures In Python
@@ -83,3 +81,8 @@ Chapter 4: Basic Data Structures In Python
       * Example using set
   * What is a dictionary
       * Example using dictionary
+
+
+Uncategorized
+---------------------------------
+  * What did Python 3 do to strings and why is everyone afraid of them?
